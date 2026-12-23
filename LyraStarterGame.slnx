@@ -1,0 +1,290 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="DebugGame" />
+    <BuildType Name="DebugGame Client" />
+    <BuildType Name="DebugGame Editor" />
+    <BuildType Name="DebugGame Server" />
+    <BuildType Name="Development" />
+    <BuildType Name="Development Client" />
+    <BuildType Name="Development Editor" />
+    <BuildType Name="Development Server" />
+    <BuildType Name="Shipping" />
+    <BuildType Name="Shipping Client" />
+    <BuildType Name="Shipping Server" />
+    <Platform Name="Win64" />
+    <Platform Name="Win64-arm64" />
+    <Platform Name="Win64-arm64ec" />
+  </Configurations>
+  <Folder Name="/Engine/">
+    <Project Path="Intermediate/ProjectFiles/UE5.vcxproj" Id="ee450f6d-9741-3f3d-a129-7df27087f86a">
+      <BuildType Project="BuiltWithUnrealBuildTool" />
+      <Platform Project="Win64" />
+      <Build Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Games/" />
+  <Folder Name="/Games/LyraStarterGame/">
+    <Project Path="Intermediate/ProjectFiles/LyraGameEOS.vcxproj" Id="2885638a-4de8-36f1-b537-7e9f6515942f">
+      <BuildType Solution="DebugGame Client|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Editor|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Server|*" Project="Invalid" />
+      <BuildType Solution="DebugGame|Win64-arm64ec" Project="Win64_arm64ec_DebugGame" />
+      <BuildType Solution="Development Client|*" Project="Invalid" />
+      <BuildType Solution="Development Editor|*" Project="Invalid" />
+      <BuildType Solution="Development Server|*" Project="Invalid" />
+      <BuildType Solution="Development|Win64-arm64ec" Project="Win64_arm64ec_Development" />
+      <BuildType Solution="Shipping Client|*" Project="Invalid" />
+      <BuildType Solution="Shipping Server|*" Project="Invalid" />
+      <BuildType Solution="Shipping|Win64-arm64ec" Project="Win64_arm64ec_Shipping" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+      <Platform Solution="DebugGame Client|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Server|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame|Win64-arm64" Project="arm64" />
+      <Platform Solution="Development Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Server|Win64-arm64" Project="x64" />
+      <Platform Solution="Development|Win64-arm64" Project="arm64" />
+      <Platform Solution="Shipping Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Server|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping|Win64-arm64" Project="arm64" />
+      <Build Solution="DebugGame Client|*" Project="false" />
+      <Build Solution="DebugGame Editor|*" Project="false" />
+      <Build Solution="DebugGame Server|*" Project="false" />
+      <Build Solution="Development Client|*" Project="false" />
+      <Build Solution="Development Editor|*" Project="false" />
+      <Build Solution="Development Server|*" Project="false" />
+      <Build Solution="Shipping Client|*" Project="false" />
+      <Build Solution="Shipping Server|*" Project="false" />
+    </Project>
+    <Project Path="Intermediate/ProjectFiles/LyraGameSteam.vcxproj" Id="16aa752c-d945-34a4-81ed-6cbdf98b5bf3">
+      <BuildType Solution="DebugGame Client|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Editor|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Server|*" Project="Invalid" />
+      <BuildType Solution="DebugGame|Win64-arm64ec" Project="Win64_arm64ec_DebugGame" />
+      <BuildType Solution="Development Client|*" Project="Invalid" />
+      <BuildType Solution="Development Editor|*" Project="Invalid" />
+      <BuildType Solution="Development Server|*" Project="Invalid" />
+      <BuildType Solution="Development|Win64-arm64ec" Project="Win64_arm64ec_Development" />
+      <BuildType Solution="Shipping Client|*" Project="Invalid" />
+      <BuildType Solution="Shipping Server|*" Project="Invalid" />
+      <BuildType Solution="Shipping|Win64-arm64ec" Project="Win64_arm64ec_Shipping" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+      <Platform Solution="DebugGame Client|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Server|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame|Win64-arm64" Project="arm64" />
+      <Platform Solution="Development Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Server|Win64-arm64" Project="x64" />
+      <Platform Solution="Development|Win64-arm64" Project="arm64" />
+      <Platform Solution="Shipping Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Server|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping|Win64-arm64" Project="arm64" />
+      <Build Solution="DebugGame Client|*" Project="false" />
+      <Build Solution="DebugGame Editor|*" Project="false" />
+      <Build Solution="DebugGame Server|*" Project="false" />
+      <Build Solution="Development Client|*" Project="false" />
+      <Build Solution="Development Editor|*" Project="false" />
+      <Build Solution="Development Server|*" Project="false" />
+      <Build Solution="Shipping Client|*" Project="false" />
+      <Build Solution="Shipping Server|*" Project="false" />
+    </Project>
+    <Project Path="Intermediate/ProjectFiles/LyraGameSteamEOS.vcxproj" Id="0d5bc95e-b0a2-3920-b8cc-c8ea53d7bd7d">
+      <BuildType Solution="DebugGame Client|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Editor|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Server|*" Project="Invalid" />
+      <BuildType Solution="DebugGame|Win64-arm64ec" Project="Win64_arm64ec_DebugGame" />
+      <BuildType Solution="Development Client|*" Project="Invalid" />
+      <BuildType Solution="Development Editor|*" Project="Invalid" />
+      <BuildType Solution="Development Server|*" Project="Invalid" />
+      <BuildType Solution="Development|Win64-arm64ec" Project="Win64_arm64ec_Development" />
+      <BuildType Solution="Shipping Client|*" Project="Invalid" />
+      <BuildType Solution="Shipping Server|*" Project="Invalid" />
+      <BuildType Solution="Shipping|Win64-arm64ec" Project="Win64_arm64ec_Shipping" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+      <Platform Solution="DebugGame Client|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Server|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame|Win64-arm64" Project="arm64" />
+      <Platform Solution="Development Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Server|Win64-arm64" Project="x64" />
+      <Platform Solution="Development|Win64-arm64" Project="arm64" />
+      <Platform Solution="Shipping Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Server|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping|Win64-arm64" Project="arm64" />
+      <Build Solution="DebugGame Client|*" Project="false" />
+      <Build Solution="DebugGame Editor|*" Project="false" />
+      <Build Solution="DebugGame Server|*" Project="false" />
+      <Build Solution="Development Client|*" Project="false" />
+      <Build Solution="Development Editor|*" Project="false" />
+      <Build Solution="Development Server|*" Project="false" />
+      <Build Solution="Shipping Client|*" Project="false" />
+      <Build Solution="Shipping Server|*" Project="false" />
+    </Project>
+    <Project Path="Intermediate/ProjectFiles/LyraServerEOS.vcxproj" Id="ce96619b-c89e-3bbb-9ad3-3fe4c2b09729">
+      <BuildType Solution="DebugGame Client|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Editor|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Server|Win64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Server" />
+      <BuildType Solution="DebugGame|*" Project="Invalid" />
+      <BuildType Solution="Development Client|*" Project="Invalid" />
+      <BuildType Solution="Development Editor|*" Project="Invalid" />
+      <BuildType Solution="Development Server|Win64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64ec" Project="Win64_arm64ec_Development_Server" />
+      <BuildType Solution="Development|*" Project="Invalid" />
+      <BuildType Solution="Shipping Client|*" Project="Invalid" />
+      <BuildType Solution="Shipping Server|Win64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64ec" Project="Win64_arm64ec_Shipping_Server" />
+      <BuildType Solution="Shipping|*" Project="Invalid" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+      <Platform Solution="DebugGame Client|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="DebugGame|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="Development|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="Shipping|Win64-arm64" Project="x64" />
+      <Build Solution="DebugGame Client|*" Project="false" />
+      <Build Solution="DebugGame Editor|*" Project="false" />
+      <Build Solution="DebugGame|*" Project="false" />
+      <Build Solution="Development Client|*" Project="false" />
+      <Build Solution="Development Editor|*" Project="false" />
+      <Build Solution="Development|*" Project="false" />
+      <Build Solution="Shipping Client|*" Project="false" />
+      <Build Solution="Shipping|*" Project="false" />
+    </Project>
+    <Project Path="Intermediate/ProjectFiles/LyraServerSteam.vcxproj" Id="89c33fe9-3b5d-38ab-bb56-74c041dfb930">
+      <BuildType Solution="DebugGame Client|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Editor|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Server|Win64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Server" />
+      <BuildType Solution="DebugGame|*" Project="Invalid" />
+      <BuildType Solution="Development Client|*" Project="Invalid" />
+      <BuildType Solution="Development Editor|*" Project="Invalid" />
+      <BuildType Solution="Development Server|Win64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64ec" Project="Win64_arm64ec_Development_Server" />
+      <BuildType Solution="Development|*" Project="Invalid" />
+      <BuildType Solution="Shipping Client|*" Project="Invalid" />
+      <BuildType Solution="Shipping Server|Win64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64ec" Project="Win64_arm64ec_Shipping_Server" />
+      <BuildType Solution="Shipping|*" Project="Invalid" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+      <Platform Solution="DebugGame Client|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="DebugGame|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="Development|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="Shipping|Win64-arm64" Project="x64" />
+      <Build Solution="DebugGame Client|*" Project="false" />
+      <Build Solution="DebugGame Editor|*" Project="false" />
+      <Build Solution="DebugGame|*" Project="false" />
+      <Build Solution="Development Client|*" Project="false" />
+      <Build Solution="Development Editor|*" Project="false" />
+      <Build Solution="Development|*" Project="false" />
+      <Build Solution="Shipping Client|*" Project="false" />
+      <Build Solution="Shipping|*" Project="false" />
+    </Project>
+    <Project Path="Intermediate/ProjectFiles/LyraServerSteamEOS.vcxproj" Id="59ca22ba-15a1-378c-af4c-56ce0c693f70">
+      <BuildType Solution="DebugGame Client|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Editor|*" Project="Invalid" />
+      <BuildType Solution="DebugGame Server|Win64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Server" />
+      <BuildType Solution="DebugGame|*" Project="Invalid" />
+      <BuildType Solution="Development Client|*" Project="Invalid" />
+      <BuildType Solution="Development Editor|*" Project="Invalid" />
+      <BuildType Solution="Development Server|Win64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64ec" Project="Win64_arm64ec_Development_Server" />
+      <BuildType Solution="Development|*" Project="Invalid" />
+      <BuildType Solution="Shipping Client|*" Project="Invalid" />
+      <BuildType Solution="Shipping Server|Win64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64ec" Project="Win64_arm64ec_Shipping_Server" />
+      <BuildType Solution="Shipping|*" Project="Invalid" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+      <Platform Solution="DebugGame Client|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="DebugGame Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="DebugGame|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Editor|Win64-arm64" Project="x64" />
+      <Platform Solution="Development Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="Development|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Client|Win64-arm64" Project="x64" />
+      <Platform Solution="Shipping Server|Win64-arm64" Project="arm64" />
+      <Platform Solution="Shipping|Win64-arm64" Project="x64" />
+      <Build Solution="DebugGame Client|*" Project="false" />
+      <Build Solution="DebugGame Editor|*" Project="false" />
+      <Build Solution="DebugGame|*" Project="false" />
+      <Build Solution="Development Client|*" Project="false" />
+      <Build Solution="Development Editor|*" Project="false" />
+      <Build Solution="Development|*" Project="false" />
+      <Build Solution="Shipping Client|*" Project="false" />
+      <Build Solution="Shipping|*" Project="false" />
+    </Project>
+    <Project Path="Intermediate/ProjectFiles/LyraStarterGame.vcxproj" Id="127835f8-7633-3f32-850a-10e8dc94ae94">
+      <BuildType Solution="DebugGame Client|Win64" Project="DebugGame_Client" />
+      <BuildType Solution="DebugGame Client|Win64-arm64" Project="DebugGame_Client" />
+      <BuildType Solution="DebugGame Client|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Client" />
+      <BuildType Solution="DebugGame Editor|Win64" Project="DebugGame_Editor" />
+      <BuildType Solution="DebugGame Editor|Win64-arm64" Project="DebugGame_Editor" />
+      <BuildType Solution="DebugGame Editor|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Editor" />
+      <BuildType Solution="DebugGame Server|Win64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64" Project="DebugGame_Server" />
+      <BuildType Solution="DebugGame Server|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Server" />
+      <BuildType Solution="DebugGame|Win64-arm64ec" Project="Win64_arm64ec_DebugGame" />
+      <BuildType Solution="Development Client|Win64" Project="Development_Client" />
+      <BuildType Solution="Development Client|Win64-arm64" Project="Development_Client" />
+      <BuildType Solution="Development Client|Win64-arm64ec" Project="Win64_arm64ec_Development_Client" />
+      <BuildType Solution="Development Editor|Win64" Project="Development_Editor" />
+      <BuildType Solution="Development Editor|Win64-arm64" Project="Development_Editor" />
+      <BuildType Solution="Development Editor|Win64-arm64ec" Project="Win64_arm64ec_Development_Editor" />
+      <BuildType Solution="Development Server|Win64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64" Project="Development_Server" />
+      <BuildType Solution="Development Server|Win64-arm64ec" Project="Win64_arm64ec_Development_Server" />
+      <BuildType Solution="Development|Win64-arm64ec" Project="Win64_arm64ec_Development" />
+      <BuildType Solution="Shipping Client|Win64" Project="Shipping_Client" />
+      <BuildType Solution="Shipping Client|Win64-arm64" Project="Shipping_Client" />
+      <BuildType Solution="Shipping Client|Win64-arm64ec" Project="Win64_arm64ec_Shipping_Client" />
+      <BuildType Solution="Shipping Server|Win64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64" Project="Shipping_Server" />
+      <BuildType Solution="Shipping Server|Win64-arm64ec" Project="Win64_arm64ec_Shipping_Server" />
+      <BuildType Solution="Shipping|Win64-arm64ec" Project="Win64_arm64ec_Shipping" />
+      <Platform Solution="*|Win64" Project="x64" />
+      <Platform Solution="*|Win64-arm64" Project="arm64" />
+      <Platform Solution="*|Win64-arm64ec" Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/Visualizers/">
+    <File Path="F:/Unreal Engine 5/UE_5.8/Engine/Extras/VisualStudioDebugging/Unreal.natjmc" />
+    <File Path="F:/Unreal Engine 5/UE_5.8/Engine/Extras/VisualStudioDebugging/Unreal.natstepfilter" />
+    <File Path="F:/Unreal Engine 5/UE_5.8/Engine/Extras/VisualStudioDebugging/Unreal.natvis" />
+  </Folder>
+  <Properties Name="ddbf523f-7eb6-4887-bd51-85a714ff87eb">
+    <Property Name="AvailablePlatforms" Value="Win64" />
+  </Properties>
+</Solution>
